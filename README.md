@@ -1,6 +1,6 @@
 # Michał Łacina
 
-I study when differences in LLM evaluation scores hold up to a closer look. I'm a Finance undergraduate at Poznań University of Economics and Business.
+Finance undergraduate at Poznań University of Economics and Business.
 
 ### Selected work
 
