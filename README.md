@@ -4,7 +4,7 @@ I reproduced all 264 statistical decisions across four archived HELM benchmark s
 
 Finance undergraduate at Poznań University of Economics and Business.
 
-- **[DialBench](https://github.com/nev93/dialbench).** In a regression test, eight pairs had matching IDs but different prompts. Pairing by ID gave p = .0078. [Matching the actual prompts](https://github.com/nev93/dialbench/pull/1) left no pairs to test.
+- **[DialBench](https://github.com/nev93/dialbench).** I found a bug that could make one AI look better by comparing answers to different questions. I added a check that verifies the questions match before reporting a difference.
 - **[ADOS](https://github.com/nev93/ados-benchmark/blob/main/research-ledger/baba-neon-strict.md).** Neon High with ADOS submitted a 459-move solution that passed independent replay under the written benchmark rules.
 
 The repositories document my research-design and review contributions and where I used AI coding tools.
