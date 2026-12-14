@@ -1,6 +1,6 @@
 # Michał Łacina
 
-When two models get different scores, I check whether they answered the same questions and whether the difference holds up. On four archived HELM subjects, my audit reproduced all 264 statistical decisions with 93 instead of 124 yes/no answers. It saved checks on algebra and chemistry and took the same number on the other two subjects.
+When two models get different scores, I check whether they answered the same questions and whether the difference holds up. On four archived HELM subjects, my audit reproduced all 264 statistical decisions using 93 yes/no answers; my earlier audit rule needed 124 for the same decisions. It saved checks on algebra and chemistry and took the same number on the other two subjects.
 
 [See how I checked the result and how I’d test it on a new benchmark](https://github.com/nev93/leaderboard-significance/blob/main/MODEL-EVAL.md).
 
