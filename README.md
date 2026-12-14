@@ -7,7 +7,7 @@ If you have exact score totals from a matched benchmark but not the paired answe
 I built it after auditing archived HELM results. In chemistry, [one final answer settled 20 open comparisons](https://github.com/nev93/leaderboard-significance/tree/main/case-studies/targeted-disclosure/threshold-bits/helm-four-panel#one-answer-settled-20-open-decisions). Across four subjects, [the follow-up reproduced all 264 decisions with 93 instead of 124 yes/no answers](https://github.com/nev93/leaderboard-significance/tree/main/case-studies/targeted-disclosure/threshold-bits/helm-triangle).
 
 - **DialBench.** Matching IDs once made two sets of answers to different questions look statistically different. [Check your own result files against the source items before pairing](https://github.com/nev93/dialbench#check-two-result-files-against-their-source-questions).
-- **ADOS.** I built an offline verifier that rejects changed task files before regrading 24 saved answers. [Check the archive](https://github.com/nev93/ados-benchmark#regrade-the-24-saved-answers) or [compare two prompts on the same task set](https://github.com/nev93/ados-benchmark#compare-your-own-prompts).
+- **ADOS.** A [459-move puzzle solve](https://github.com/nev93/ados-benchmark#puzzle-replay) passed independent replay and failed when a movement rule took effect a turn earlier. I built a separate offline grader to [compare two prompts on the same tasks](https://github.com/nev93/ados-benchmark#compare-your-own-prompts).
 
 I study Finance at Poznań University of Economics and Business. The repos document what I designed, what I checked, and where I used AI coding tools.
 
