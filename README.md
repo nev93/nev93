@@ -1,8 +1,8 @@
 # Michał Łacina
 
-When two models get different scores, I check whether they answered the same questions and whether the difference holds up. On four archived HELM subjects, my audit reproduced all 264 statistical decisions using 93 yes/no answers; my earlier audit rule needed 124 for the same decisions. It saved checks on algebra and chemistry and took the same number on the other two subjects.
+I write Python tools to check whether differences between model scores hold up. On four archived HELM subjects, my audit reproduced all 264 statistical decisions using 93 yes/no answers; my earlier audit rule needed 124 for the same decisions. It saved checks on algebra and chemistry and took the same number on the other two subjects.
 
-[See how I checked the result and how I’d test it on a new benchmark](https://github.com/nev93/leaderboard-significance/blob/main/MODEL-EVAL.md).
+On a new benchmark, I’d test which checks the team can skip without changing its statistical decisions. [See one question the audit can skip, and replay the HELM result](https://github.com/nev93/leaderboard-significance/blob/main/MODEL-EVAL.md).
 
 If you already have exact score totals from a matched benchmark, [run the panel planner on your totals](https://github.com/nev93/leaderboard-significance/tree/main/case-studies/targeted-disclosure/threshold-bits/own-panel). It tells you what is settled and writes the next question for the person who holds the paired scores. It runs locally; there’s nothing to upload.
 
